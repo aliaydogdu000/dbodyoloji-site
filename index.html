@@ -3,22 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sincan İşitme Cihazı Merkezi | DB Odyoloji İşitme Cihazları</title>
-  <meta name="description" content="DB Odyoloji İşitme Cihazları: Sincan Gökçek'te ücretsiz işitme testi, işitme cihazı denemesi, SGK rapor desteği, pil, bakım ve teknik servis.">
+  <title>DB Odyoloji İşitme Cihazları | Sincan</title>
+  <meta name="description" content="DB Odyoloji İşitme Cihazları: Sincan Gökçek'te ücretsiz işitme testi, Philips işitme cihazları, SGK desteği ve tüm markalara teknik servis.">
   <meta property="og:title" content="DB Odyoloji İşitme Cihazları – Sincan / Ankara">
-  <meta property="og:description" content="Ücretsiz işitme testi, cihaz denemesi, SGK desteği ve teknik servis.">
+  <meta property="og:description" content="Ücretsiz işitme testi, Philips işitme cihazları, SGK desteği ve tüm markalara teknik servis.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dbodyoloji.com/">
+  <meta name="theme-color" content="#002e60">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="stylesheet" href="css/style.css?v=12">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
     "name": "DB Odyoloji İşitme Cihazları",
+    "url": "https://dbodyoloji.com/",
     "telephone": "+905366605220",
     "address": {
       "@type": "PostalAddress",
@@ -38,398 +41,295 @@
 </head>
 <body>
 
-  <!-- Duyuru şeridi -->
-  <a class="announce" href="#iletisim">
-    <span class="material-symbols-rounded">campaign</span>
-    <span>Ücretsiz işitme testi için hemen randevu alın</span>
-    <strong>Detaylar için tıklayın</strong>
-    <span class="material-symbols-rounded sm">arrow_forward</span>
-  </a>
-
-  <!-- Üst menü -->
-  <header class="header" id="top">
-    <div class="container header-inner">
+  <header class="top" id="top">
+    <div class="wrap top-in">
       <a class="brand" href="#top" aria-label="DB Odyoloji ana sayfa">
-        <img class="brand-logo" src="assets/logo-navy.svg" alt="DB Odyoloji" width="52" height="50">
-        <span class="brand-text">
-          <strong>İşitme Cihazları</strong>
-          <small>Satış ve Uygulama Merkezi</small>
-        </span>
+        <img class="brand-logo" src="assets/logo-white.svg" alt="DB Odyoloji" width="50" height="48">
+        <span class="brand-text"><strong>İşitme Cihazları</strong><small>Satış ve Uygulama Merkezi</small></span>
       </a>
-      <nav class="nav" id="nav">
+      <nav class="nav" id="nav" aria-label="Ana menü">
         <a href="#yardim">Hizmetler</a>
-        <a href="#urunler">Ürünler</a>
-        <a href="#servis">Teknik Servis</a>
+        <a href="#philips">Philips</a>
+        <a href="#servis">Teknik servis</a>
         <a href="#sgk">SGK</a>
-        <a href="#yorumlar">Yorumlar</a>
-        <a href="#sss">SSS</a>
+        <a href="#sss">Sorular</a>
         <a href="#iletisim">İletişim</a>
       </nav>
-      <div class="header-actions">
-        <a class="btn btn-wa" href="https://wa.me/905074753255?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .4-.06.62.47.24.55.8 1.89.87 2.03.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg>
-          <span>WhatsApp</span>
-        </a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">
-          <span class="material-symbols-rounded">menu</span>
-        </button>
+      <div class="top-actions">
+        <a class="call" href="tel:+905366605220"><span class="material-symbols-rounded">call</span><span>0536 660 52 20</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false"><span class="material-symbols-rounded">menu</span></button>
       </div>
     </div>
   </header>
 
   <main>
 
-    <!-- Hero -->
+    <!-- Hero: odyogram -->
     <section class="hero">
-      <div class="container hero-grid">
+      <div class="wrap hero-grid">
         <div class="hero-copy">
-          <span class="pill"><span class="material-symbols-rounded sm">verified</span> SİNCAN İŞİTME CİHAZI MERKEZİ</span>
-          <h1>Her Sesi<br><span class="accent">Yeniden Duyun</span></h1>
-          <p class="lead">DB Odyoloji İşitme Cihazları olarak Sincan Gökçek'teki merkezimizde ücretsiz işitme testi, Philips işitme cihazı denemesi, SGK rapor desteği ve tüm markalara teknik servis hizmeti sunuyoruz.</p>
-          <div class="hero-buttons">
-            <a class="btn btn-primary" href="#urunler">Ürünleri İncele</a>
-            <a class="btn btn-ghost" href="tel:+905366605220">Ücretsiz Bilgi Al</a>
+          <p class="kicker" id="openNow"><span class="dot"></span> Sincan, Ankara</p>
+          <h1>Sesleri yeniden net duyun</h1>
+          <p class="lead">Ücretsiz işitme testi ile başlıyoruz. Sonucunuza göre Philips işitme cihazını ayarlıyor, satın almadan önce günlük hayatınızda denemenizi sağlıyoruz.</p>
+          <div class="hero-cta">
+            <a class="btn btn-light" href="https://wa.me/905074753255?text=Merhaba%2C%20%C3%BCcretsiz%20i%C5%9Fitme%20testi%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
+              Test için randevu al
+            </a>
+            <a class="btn btn-line" href="tel:+905366605220"><span class="material-symbols-rounded">call</span> Hemen ara</a>
           </div>
-          <a class="rating-chip" href="https://share.google/O4GDtvAfEBTPx33Xl" target="_blank" rel="noopener">
-            <span class="stars" aria-hidden="true">★★★★★</span>
-            <span><strong>5,0</strong> · Google'da 44 yorum</span>
+          <a class="g-rating" href="https://share.google/O4GDtvAfEBTPx33Xl" target="_blank" rel="noopener">
+            <strong>5,0</strong>
+            <span class="stars" aria-label="5 üzerinden 5">★★★★★</span>
+            <span>Google'da 44 değerlendirme</span>
           </a>
         </div>
-        <div class="hero-media">
-          <img src="assets/hero.jpg" alt="Kulak içi işitme cihazı" width="960" height="800">
-          <div class="hero-badge">
-            <span class="material-symbols-rounded">hearing</span>
-            <div><strong>Ücretsiz</strong><small>işitme testi</small></div>
-          </div>
-        </div>
+
+        <figure class="audiogram" aria-label="Örnek odyogram: frekansa göre işitme eşiği">
+          <figcaption>
+            <span>Odyogram</span>
+            <span class="legend"><i class="lg-r"></i> Sağ kulak <i class="lg-l"></i> Sol kulak</span>
+          </figcaption>
+          <div class="fig" id="audio"></div>
+          <p class="fig-note">İşitme testinin sonucu böyle bir grafikle gösterilir. Eğri aşağı indikçe o sesi duymak zorlaşır. Bu grafik bir örnektir.</p>
+        </figure>
       </div>
     </section>
 
-    <!-- Koyu duyuru bandı -->
-    <section class="promo">
-      <div class="container promo-inner">
-        <span class="promo-tag">YENİ</span>
+    <!-- Rakamlar -->
+    <section class="facts">
+      <div class="wrap facts-row">
+        <div><b>Ücretsiz</b><span>işitme testi ve deneme</span></div>
+        <div><b>Philips</b><span>HearLink işitme cihazları</span></div>
+        <div><b>Tüm markalar</b><span>teknik servis ve onarım</span></div>
+        <div><b>SGK</b><span>rapor ve katkı payı desteği</span></div>
+      </div>
+    </section>
+
+    <!-- Yardım: liste -->
+    <section class="band" id="yardim">
+      <div class="wrap help-grid">
+        <div class="help-photo">
+          <img src="assets/hero.jpg" alt="Kulak içi işitme cihazı" loading="lazy">
+          <div class="photo-tag"><span class="material-symbols-rounded">location_on</span> Gökçek, Sincan</div>
+        </div>
         <div>
-          <strong>Ücretsiz deneme imkânı</strong>
-          <p>Size uygun işitme cihazını satın almadan önce günlük hayatınızda deneyin.</p>
-        </div>
-        <a class="btn btn-light" href="#iletisim">Randevu al <span class="material-symbols-rounded sm">arrow_forward</span></a>
-      </div>
-    </section>
-
-    <!-- Marka şeridi -->
-    <section class="brands">
-      <div class="container">
-        <p class="eyebrow center">MARKAMIZ</p>
-        <div class="brand-row">
-          <span class="b-philips">PHILIPS</span><span class="b-hearlink">HearLink</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Size nasıl yardımcı olabiliriz -->
-    <section class="section" id="yardim">
-      <div class="container">
-        <div class="section-head">
-          <h2>Size nasıl yardımcı olabiliriz?</h2>
-          <p>Durumunuza en yakın cümleyi seçin, size en uygun hizmeti birlikte planlayalım.</p>
-        </div>
-        <div class="cards-3">
-          <a class="help-card" href="#iletisim">
-            <span class="icon material-symbols-rounded">record_voice_over</span>
-            <h3>“Sohbetleri takip edemiyorum”</h3>
-            <p>Özellikle kalabalık ortamlarda anlamakta zorlanıyorsanız işitmenizi ölçelim.</p>
-            <span class="more">İşitme testi <span class="material-symbols-rounded sm">arrow_forward</span></span>
-          </a>
-          <a class="help-card" href="#iletisim">
-            <span class="icon material-symbols-rounded">tv</span>
-            <h3>“Televizyonu yüksek sesle izliyorum”</h3>
-            <p>İşitme kaybının derecesini ve tipini odyolojik değerlendirmeyle belirleyelim.</p>
-            <span class="more">Odyolojik değerlendirme <span class="material-symbols-rounded sm">arrow_forward</span></span>
-          </a>
-          <a class="help-card" href="#iletisim">
-            <span class="icon material-symbols-rounded">tune</span>
-            <h3>“Zaten bir cihazım var”</h3>
-            <p>Hangi marka olursa olsun cihazınızı kontrol edip ayarlarını güncelleyelim.</p>
-            <span class="more">Cihaz kontrolü <span class="material-symbols-rounded sm">arrow_forward</span></span>
-          </a>
-          <a class="help-card" href="#urunler">
-            <span class="icon material-symbols-rounded">hearing</span>
-            <h3>“Yeni bir cihaz istiyorum”</h3>
-            <p>İşitme profilinize ve yaşam tarzınıza uygun modelleri ücretsiz deneyin.</p>
-            <span class="more">Cihaz seçimi <span class="material-symbols-rounded sm">arrow_forward</span></span>
-          </a>
-          <a class="help-card" href="#servis">
-            <span class="icon material-symbols-rounded">build</span>
-            <h3>“Cihazım çalışmıyor”</h3>
-            <p>Markası ne olursa olsun hoparlör, mikrofon, hortum ve kalıp sorunlarını merkezimizde inceleyelim.</p>
-            <span class="more">Teknik servis <span class="material-symbols-rounded sm">arrow_forward</span></span>
-          </a>
-          <a class="help-card" href="#sgk">
-            <span class="icon material-symbols-rounded">account_balance</span>
-            <h3>“SGK desteği alabilir miyim?”</h3>
-            <p>Rapor, reçete ve katkı payı sürecini sizin için adım adım anlatalım.</p>
-            <span class="more">SGK bilgileri <span class="material-symbols-rounded sm">arrow_forward</span></span>
-          </a>
+          <h2>Hangisi size benziyor?</h2>
+          <p class="sub">Durumunuzu seçin, WhatsApp'tan bize yazın. Size ne yapacağımızı ve ne kadar süreceğini söyleyelim.</p>
+          <ul class="help-list">
+            <li><a href="https://wa.me/905074753255?text=Merhaba%2C%20kalabal%C4%B1kta%20konu%C5%9Fmalar%C4%B1%20anlamakta%20zorlan%C4%B1yorum." target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">record_voice_over</span>
+              <span><b>“Kalabalıkta konuşmaları kaçırıyorum”</b><small>İşitme testi ve konuşmayı anlama ölçümü</small></span>
+              <span class="material-symbols-rounded go">arrow_outward</span></a></li>
+            <li><a href="https://wa.me/905074753255?text=Merhaba%2C%20televizyonu%20y%C3%BCksek%20sesle%20izliyorum%2C%20i%C5%9Fitme%20testi%20yapt%C4%B1rmak%20istiyorum." target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">tv</span>
+              <span><b>“Televizyonun sesini hep açıyorum”</b><small>Odyolojik değerlendirme</small></span>
+              <span class="material-symbols-rounded go">arrow_outward</span></a></li>
+            <li><a href="https://wa.me/905074753255?text=Merhaba%2C%20yeni%20bir%20i%C5%9Fitme%20cihaz%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">hearing</span>
+              <span><b>“Yeni bir cihaz istiyorum”</b><small>Philips modellerini ücretsiz deneme</small></span>
+              <span class="material-symbols-rounded go">arrow_outward</span></a></li>
+            <li><a href="https://wa.me/905074753255?text=Merhaba%2C%20mevcut%20i%C5%9Fitme%20cihaz%C4%B1m%C4%B1n%20ayar%C4%B1n%C4%B1%20yapt%C4%B1rmak%20istiyorum." target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">tune</span>
+              <span><b>“Cihazım var ama iyi duymuyorum”</b><small>Kontrol ve yeniden ayar, her marka</small></span>
+              <span class="material-symbols-rounded go">arrow_outward</span></a></li>
+            <li><a href="https://wa.me/905074753255?text=Merhaba%2C%20i%C5%9Fitme%20cihaz%C4%B1m%20bozuldu%2C%20teknik%20servis%20istiyorum." target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">build</span>
+              <span><b>“Cihazım bozuldu”</b><small>Arıza tespiti ve onarım, her marka</small></span>
+              <span class="material-symbols-rounded go">arrow_outward</span></a></li>
+            <li><a href="https://wa.me/905074753255?text=Merhaba%2C%20SGK%20i%C5%9Fitme%20cihaz%C4%B1%20deste%C4%9Fi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+              <span class="material-symbols-rounded">account_balance</span>
+              <span><b>“SGK desteği alabilir miyim?”</b><small>Rapor, reçete ve katkı payı</small></span>
+              <span class="material-symbols-rounded go">arrow_outward</span></a></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Süreç -->
-    <section class="section alt" id="surec">
-      <div class="container">
-        <div class="process-top">
-          <div>
-            <p class="eyebrow"><span class="material-symbols-rounded sm">check_circle</span> NEDEN BİZ?</p>
-            <h2>Merkezimizde süreç nasıl işliyor?</h2>
-            <p class="muted">İşitme kaybında doğru çözüm, doğru ölçümle başlar. Merkezimize gelen herkes için aşağıdaki adımları uyguluyoruz.</p>
-          </div>
-          <div class="process-media">
-            <img src="assets/philips-hearlink-family.jpg" alt="Philips HearLink işitme cihazı ailesi" loading="lazy">
-          </div>
+    <!-- Süreç: istasyon hattı -->
+    <section class="band tint" id="surec">
+      <div class="wrap">
+        <div class="head-row">
+          <h2>Merkezimizde süreç</h2>
+          <p class="sub">İlk ziyaretten sonraki yıllara kadar aynı ekip, aynı adres.</p>
         </div>
-        <ol class="steps-5">
-          <li><span class="material-symbols-rounded">person_search</span><strong>Uzman değerlendirmesi</strong><p>Şikâyetlerinizi dinliyor, işitmenizi detaylı ölçüyoruz.</p></li>
-          <li><span class="material-symbols-rounded">tune</span><strong>Kişiye özel ayar</strong><p>Cihazı işitme profilinize göre programlıyoruz.</p></li>
-          <li><span class="material-symbols-rounded">graphic_eq</span><strong>Doğrulama ölçümü</strong><p>Ayarların kulağınızda doğru çalıştığını kontrol ediyoruz.</p></li>
-          <li><span class="material-symbols-rounded">volunteer_activism</span><strong>Deneme süreci</strong><p>Karar vermeden önce cihazı günlük hayatınızda deniyorsunuz.</p></li>
-          <li><span class="material-symbols-rounded">support_agent</span><strong>Satış sonrası destek</strong><p>Düzenli kontrol, temizlik ve ayarlarla yanınızdayız.</p></li>
+        <ol class="route">
+          <li><span class="stop"></span><b>Dinliyoruz</b><p>Şikâyetinizi ve günlük hayatınızı konuşuyoruz.</p></li>
+          <li><span class="stop"></span><b>Ölçüyoruz</b><p>İşitme testi ile odyogramınızı çıkarıyoruz.</p></li>
+          <li><span class="stop"></span><b>Ayarlıyoruz</b><p>Cihazı odyogramınıza göre programlıyoruz.</p></li>
+          <li><span class="stop"></span><b>Deniyorsunuz</b><p>Karar vermeden önce cihazı evde, sokakta, sohbette kullanıyorsunuz.</p></li>
+          <li><span class="stop"></span><b>Yanınızdayız</b><p>Düzenli kontrol, temizlik ve ince ayar.</p></li>
         </ol>
       </div>
     </section>
 
-    <!-- Ürünler -->
-    <section class="section" id="urunler">
-      <div class="container">
-        <div class="section-head row">
-          <div>
-            <h2>Popüler İşitme Cihazları</h2>
-            <p>Merkezimizde ücretsiz deneyebileceğiniz Philips HearLink modelleri.</p>
-          </div>
-          <a class="link" href="https://wa.me/905074753255?text=Merhaba%2C%20i%C5%9Fitme%20cihaz%C4%B1%20modelleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Tüm modelleri sorun <span class="material-symbols-rounded sm">arrow_forward</span></a>
+    <!-- Philips -->
+    <section class="band" id="philips">
+      <div class="wrap">
+        <div class="head-row">
+          <h2>Philips HearLink işitme cihazları</h2>
+          <p class="sub">Kulak arkasından görünmeyen kulak içine kadar tüm modelleri merkezimizde ücretsiz deneyebilirsiniz.</p>
         </div>
-        <div class="cards-3">
-          <article class="product">
-            <div class="product-img"><img src="assets/philips-ric.jpg" alt="Philips HearLink kulak arkası işitme cihazı" loading="lazy"></div>
-            <div class="product-body">
-              <span class="tag">PHILIPS</span>
-              <h3>HearLink kulak arkası (RIC/BTE)</h3>
-              <p>Şarj edilebilir, Bluetooth bağlantılı modeller. Hafiften ileri dereceye kadar her işitme kaybına uygun seçenekler.</p>
-              <a class="product-link" href="https://wa.me/905074753255?text=Merhaba%2C%20HearLink%20kulak%20arkası%20(RIC/BTE)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan bilgi al <span class="material-symbols-rounded">arrow_forward</span></a>
-            </div>
+        <div class="philips-grid">
+          <figure class="ph-feature">
+            <img src="assets/philips-hearlink-family.jpg" alt="Philips HearLink işitme cihazı ailesi" loading="lazy">
+          </figure>
+          <article class="ph-card">
+            <img src="assets/philips-ric.jpg" alt="Philips HearLink kulak arkası işitme cihazı" loading="lazy">
+            <div><h3>Kulak arkası</h3><p>Şarj edilebilir, Bluetooth bağlantılı. Hafiften ileri dereceye kadar.</p></div>
           </article>
-          <article class="product">
-            <div class="product-img"><img src="assets/philips-in-ear.jpg" alt="Philips HearLink kulak içi işitme cihazları" loading="lazy"></div>
-            <div class="product-body">
-              <span class="tag">PHILIPS</span>
-              <h3>HearLink kulak içi (IIC/CIC)</h3>
-              <p>Kulak kanalına yerleşen, dışarıdan neredeyse görünmeyen, kişiye özel üretilen küçük modeller.</p>
-              <a class="product-link" href="https://wa.me/905074753255?text=Merhaba%2C%20HearLink%20kulak%20içi%20(IIC/CIC)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan bilgi al <span class="material-symbols-rounded">arrow_forward</span></a>
-            </div>
+          <article class="ph-card">
+            <img src="assets/philips-in-ear.jpg" alt="Philips HearLink kulak içi işitme cihazları" loading="lazy">
+            <div><h3>Kulak içi</h3><p>Kulağınıza özel üretilir, dışarıdan neredeyse görünmez.</p></div>
           </article>
-          <article class="product">
-            <div class="product-img cover"><img src="assets/app-control.jpg" alt="İşitme cihazını telefondan kontrol" loading="lazy"></div>
-            <div class="product-body">
-              <span class="tag">PHILIPS</span>
-              <h3>Bluetooth ve telefondan kontrol</h3>
-              <p>Philips HearLink cihazlar iPhone ve Android telefonlara bağlanır; aramaları ve müziği doğrudan cihazınızda duyarsınız.</p>
-              <a class="product-link" href="https://wa.me/905074753255?text=Merhaba%2C%20Bluetooth%20ba%C4%9Flant%C4%B1l%C4%B1%20Philips%20modelleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan bilgi al <span class="material-symbols-rounded">arrow_forward</span></a>
-            </div>
+          <article class="ph-card">
+            <img src="assets/app-control.jpg" alt="İşitme cihazını telefondan kontrol" loading="lazy" class="cover">
+            <div><h3>Telefondan kontrol</h3><p>iPhone ve Android'e bağlanır, aramaları doğrudan cihazdan duyarsınız.</p></div>
           </article>
         </div>
+        <a class="text-link" href="https://wa.me/905074753255?text=Merhaba%2C%20Philips%20i%C5%9Fitme%20cihazlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Model ve fiyat bilgisi için WhatsApp'tan yazın <span class="material-symbols-rounded">arrow_forward</span></a>
+      </div>
+    </section>
+
+    <!-- Teknik servis: marka duvarı -->
+    <section class="band navy" id="servis">
+      <div class="wrap service-grid">
+        <div>
+          <h2>Hangi markayı kullanırsanız kullanın, servisiniz burada</h2>
+          <p class="sub">Cihazınızı nereden almış olursanız olun; arıza tespiti, onarım, parça değişimi, temizlik ve yeniden ayar için getirin.</p>
+          <ul class="checks">
+            <li><span class="material-symbols-rounded">check</span> Ücretsiz arıza tespiti</li>
+            <li><span class="material-symbols-rounded">check</span> Hoparlör, mikrofon, hortum ve kalıp değişimi</li>
+            <li><span class="material-symbols-rounded">check</span> Pil, filtre, dom ve aksesuar</li>
+          </ul>
+          <a class="btn btn-light" href="https://wa.me/905074753255?text=Merhaba%2C%20i%C5%9Fitme%20cihaz%C4%B1m%20i%C3%A7in%20teknik%20servis%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+            <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg> Servis için yazın
+          </a>
+        </div>
+        <p class="brand-wall" aria-label="Servis verdiğimiz markalar">
+          <span class="hl">Philips</span> <span>Phonak</span> <span>Oticon</span> <span>Signia</span> <span>Siemens</span> <span>Widex</span> <span>ReSound</span> <span>Starkey</span> <span>Unitron</span> <span>Bernafon</span> <span>Rexton</span> <span>Audio&nbsp;Service</span> <span>Hansaton</span> <span>Beltone</span> <span>Interton</span> <span>Sonic</span> <span class="etc">ve diğerleri</span>
+        </p>
       </div>
     </section>
 
     <!-- SGK -->
-    <section class="sgk" id="sgk">
-      <div class="container sgk-inner">
-        <span class="material-symbols-rounded big">account_balance</span>
-        <h2>SGK İşitme Cihazı Katkı Payını Öğrenin</h2>
-        <p>Raporlu işitme kaybında SGK, işitme cihazı bedelinin bir kısmını karşılar. Rapor, reçete ve ödeme sürecinde size yardımcı olalım.</p>
-        <a class="btn btn-light" href="tel:+905366605220">Bizi arayın <span class="material-symbols-rounded sm">call</span></a>
-      </div>
-    </section>
-
-    <!-- Hizmetler -->
-    <section class="section" id="hizmetler">
-      <div class="container">
-        <div class="section-head center">
-          <h2>Sincan merkezimizde sunduğumuz hizmetler</h2>
-          <p>İşitme cihazınızın ömrünü uzatmak ve her gün en iyi performansı almanız için profesyonel hizmet.</p>
-        </div>
-        <div class="cards-4">
-          <div class="service"><span class="icon blue material-symbols-rounded">hearing</span><h3>Kapsamlı İşitme Testi</h3><p>Uzman odyolog eşliğinde işitme seviyenizi ölçüyor, sonuçları birlikte yorumluyoruz.</p></div>
-          <div class="service"><span class="icon green material-symbols-rounded">cleaning_services</span><h3>Cihaz Temizliği ve Bakım</h3><p>Cihazınızı profesyonel ekipmanla temizliyor, performansını kontrol ediyoruz.</p></div>
-          <div class="service"><span class="icon orange material-symbols-rounded">filter_alt</span><h3>Filtre ve Pil Değişimi</h3><p>Kulak kiri filtresi, dom ve pil değişimini hızlıca merkezimizde yapıyoruz.</p></div>
-          <div class="service"><span class="icon purple material-symbols-rounded">build</span><h3>Teknik Servis ve Onarım</h3><p>Hortum, kalıp ve parça değişimi ile arızalı cihazınızı yeniden çalışır hale getiriyoruz.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tüm markalara teknik servis -->
-    <section class="section service-all" id="servis">
-      <div class="container service-all-grid">
+    <section class="band" id="sgk">
+      <div class="wrap sgk-grid">
         <div>
-          <p class="eyebrow"><span class="material-symbols-rounded sm">build</span> TEKNİK SERVİS</p>
-          <h2>Tüm marka işitme cihazlarına teknik servis</h2>
-          <p class="muted">Cihazınızı nereden almış olursanız olun; arıza tespiti, onarım, parça değişimi, temizlik ve yeniden programlama için merkezimize getirebilirsiniz.</p>
-          <ul class="check-list">
-            <li><span class="material-symbols-rounded sm">check</span> Ücretsiz arıza tespiti</li>
-            <li><span class="material-symbols-rounded sm">check</span> Hoparlör, mikrofon, hortum ve kalıp değişimi</li>
-            <li><span class="material-symbols-rounded sm">check</span> Bakım, temizlik ve yeniden ayar</li>
-          </ul>
-          <a class="btn btn-wa" href="https://wa.me/905074753255?text=Merhaba%2C%20i%C5%9Fitme%20cihaz%C4%B1m%20i%C3%A7in%20teknik%20servis%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Servis için WhatsApp'tan yaz</a>
+          <h2>SGK işitme cihazı desteği</h2>
+          <p class="sub">Raporlu işitme kaybında SGK cihaz bedelinin bir kısmını karşılar. Süreci baştan sona birlikte yürütüyoruz.</p>
+          <a class="btn btn-navy" href="tel:+905366605220"><span class="material-symbols-rounded">call</span> SGK sürecini sorun</a>
         </div>
-        <ul class="brand-chips"><li>Philips</li><li>Phonak</li><li>Oticon</li><li>Signia</li><li>Siemens</li><li>Widex</li><li>ReSound</li><li>Starkey</li><li>Unitron</li><li>Bernafon</li><li>Rexton</li><li>Audio Service</li><li>Hansaton</li><li>Beltone</li><li>Interton</li><li>Sonic</li><li class="more-chip">ve diğer tüm markalar</li></ul>
+        <ol class="sgk-steps">
+          <li><span class="material-symbols-rounded">clinical_notes</span><div><b>Rapor</b><p>KBB hekiminden işitme cihazı raporu alınır.</p></div></li>
+          <li><span class="material-symbols-rounded">receipt_long</span><div><b>Reçete</b><p>Rapora göre reçete düzenlenir, belgeleri birlikte kontrol ederiz.</p></div></li>
+          <li><span class="material-symbols-rounded">hearing</span><div><b>Cihaz</b><p>Cihazınızı ayarlayıp teslim ediyor, SGK işlemlerini tamamlıyoruz.</p></div></li>
+        </ol>
       </div>
     </section>
 
-    <!-- 3 adım -->
-    <section class="section alt">
-      <div class="container">
-        <div class="section-head center">
-          <h2>İşitme Cihazına 3 Kolay Adımda Sahip Olun</h2>
-          <p>Randevudan cihazınızı kullanmaya başlamanıza kadar her adımda yanınızdayız.</p>
-        </div>
-        <div class="steps-3">
-          <div class="step"><span class="num">1</span><h3>Randevu alın</h3><p>Telefon veya WhatsApp ile size uygun saati birlikte belirleyelim.</p></div>
-          <div class="step"><span class="num">2</span><h3>Ücretsiz test ve deneme</h3><p>İşitmenizi ölçüp size uygun cihazı aynı ziyarette deneyin.</p></div>
-          <div class="step"><span class="num">3</span><h3>Cihazınızla tanışın</h3><p>Ayarları yapılmış cihazınızla ayrılın, kontrollerinize düzenli gelin.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Yorumlar -->
-    <section class="section" id="yorumlar">
-      <div class="container">
-        <div class="section-head center">
-          <h2>Danışanlarımız ne diyor?</h2>
-          <p>Google İşletme Profilimizdeki değerlendirmeler.</p>
-        </div>
-        <div class="review-summary">
-          <div class="score">5,0</div>
-          <div>
-            <div class="stars big" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
-            <p>Google'da <strong>44</strong> değerlendirme</p>
+    <!-- Yorum + SSS -->
+    <section class="band tint" id="sss">
+      <div class="wrap faq-grid">
+        <aside class="review-card">
+          <p class="r-score">5,0</p>
+          <p class="stars big" aria-label="5 üzerinden 5">★★★★★</p>
+          <p>Google İşletme Profilimizde <b>44</b> değerlendirme</p>
+          <a class="btn btn-navy" href="https://share.google/O4GDtvAfEBTPx33Xl" target="_blank" rel="noopener">Yorumları okuyun <span class="material-symbols-rounded">open_in_new</span></a>
+        </aside>
+        <div>
+          <h2>Sık sorulan sorular</h2>
+          <div class="faq">
+            <details open>
+              <summary>İşitme testi ücretli mi?</summary>
+              <p>Hayır. İşitme testi ve ilk değerlendirme ücretsizdir. Randevu alarak beklemeden test olabilirsiniz.</p>
+            </details>
+            <details>
+              <summary>Cihazı satın almadan deneyebilir miyim?</summary>
+              <p>Evet. Size uygun modeli ayarlayıp günlük hayatınızda denemenizi sağlıyoruz; kararınızı deneme sonrasında verirsiniz.</p>
+            </details>
+            <details>
+              <summary>SGK işitme cihazı bedelini karşılıyor mu?</summary>
+              <p>Raporlu işitme kaybında SGK cihaz bedelinin bir kısmını karşılar. Rapor ve reçete sürecinde size yol gösteriyoruz.</p>
+            </details>
+            <details>
+              <summary>Başka yerden aldığım cihaza servis veriyor musunuz?</summary>
+              <p>Evet. Philips, Phonak, Oticon, Signia, Widex, ReSound, Starkey, Unitron ve diğer tüm markalar için kontrol, ayar, bakım ve onarım yapıyoruz.</p>
+            </details>
+            <details>
+              <summary>Merkeze nasıl ulaşırım?</summary>
+              <p>Merkezimiz Sincan Gökçek Mahallesi, 361. Sokak No: 4/2 adresinde. Aşağıdaki haritadan yol tarifi alabilirsiniz.</p>
+            </details>
           </div>
-          <a class="btn btn-primary" href="https://share.google/O4GDtvAfEBTPx33Xl" target="_blank" rel="noopener">Yorumları Google'da oku <span class="material-symbols-rounded sm">open_in_new</span></a>
-        </div>
-        <!-- Gerçek Google yorumları gelince buraya .review kartları eklenecek:
-        <div class="cards-3">
-          <article class="review">
-            <div class="review-head"><span class="avatar">A</span><div><strong>Ad Soyad</strong><small>Ay 2026 · Google yorumu</small></div></div>
-            <div class="stars">★★★★★</div>
-            <p>Yorum metni…</p>
-          </article>
-        </div>
-        -->
-      </div>
-    </section>
-
-    <!-- SSS -->
-    <section class="section alt" id="sss">
-      <div class="container narrow">
-        <div class="section-head center">
-          <h2>Sıkça sorulan sorular</h2>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>İşitme testi ücretli mi?</summary>
-            <p>Hayır. Merkezimizde işitme testi ve ilk değerlendirme ücretsizdir. Randevu alarak beklemeden test olabilirsiniz.</p>
-          </details>
-          <details>
-            <summary>Cihazı satın almadan deneyebilir miyim?</summary>
-            <p>Evet. Size uygun modeli ayarlayıp günlük hayatınızda denemenizi sağlıyoruz; kararınızı deneme sonrasında verirsiniz.</p>
-          </details>
-          <details>
-            <summary>SGK işitme cihazı bedelini karşılıyor mu?</summary>
-            <p>Raporlu işitme kaybında SGK cihaz bedelinin bir kısmını karşılar. Rapor ve reçete sürecinde size yol gösteriyoruz.</p>
-          </details>
-          <details>
-            <summary>Başka yerden aldığım cihazın ayarını yapıyor musunuz?</summary>
-            <p>Evet. Philips, Phonak, Oticon, Signia, Widex, ReSound, Starkey, Unitron ve diğer tüm markalar için kontrol, ayar, bakım ve onarım yapıyoruz.</p>
-          </details>
-          <details>
-            <summary>Merkeze nasıl ulaşırım?</summary>
-            <p>Merkezimiz Sincan Gökçek Mahallesi, 361. Sokak No: 4/2 adresindedir. Aşağıdaki haritadan yol tarifi alabilirsiniz.</p>
-          </details>
         </div>
       </div>
     </section>
 
-    <!-- İletişim + Harita -->
-    <section class="section" id="iletisim">
-      <div class="container contact-grid">
+    <!-- İletişim -->
+    <section class="contact" id="iletisim">
+      <iframe
+        title="DB Odyoloji İşitme Cihazları konumu"
+        src="https://maps.google.com/maps?q=DB%20Odyoloji%20%C4%B0%C5%9Fitme%20Cihazlar%C4%B1%2C%20G%C3%B6k%C3%A7ek%20361.%20Sk.%20No%3A4%2F2%20Sincan%20Ankara&z=16&hl=tr&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div class="wrap contact-in">
         <div class="contact-card">
-          <h2>Bize ulaşın</h2>
-          <p class="muted">Randevu ve bilgi için arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>
-          <ul class="contact-list">
-            <li><span class="material-symbols-rounded">location_on</span><div><strong>Adres</strong><span>Gökçek, 361. Sk. No: 4/2<br>06949 Sincan / Ankara</span></div></li>
-            <li><span class="material-symbols-rounded">call</span><div><strong>Telefon</strong><a href="tel:+905366605220">0536 660 52 20</a></div></li>
-            <li><span class="material-symbols-rounded">chat</span><div><strong>WhatsApp</strong><a href="https://wa.me/905074753255" target="_blank" rel="noopener">0507 475 32 55</a></div></li>
-            <li><span class="material-symbols-rounded">schedule</span><div><strong>Çalışma saatleri</strong>
+          <h2>Bize uğrayın</h2>
+          <dl class="info">
+            <div><dt><span class="material-symbols-rounded">location_on</span> Adres</dt><dd>Gökçek, 361. Sk. No: 4/2<br>06949 Sincan / Ankara</dd></div>
+            <div><dt><span class="material-symbols-rounded">call</span> Telefon</dt><dd><a href="tel:+905366605220">0536 660 52 20</a></dd></div>
+            <div><dt><span class="material-symbols-rounded">chat</span> WhatsApp</dt><dd><a href="https://wa.me/905074753255" target="_blank" rel="noopener">0507 475 32 55</a></dd></div>
+            <div><dt><span class="material-symbols-rounded">schedule</span> Saatler</dt><dd>
               <table class="hours">
                 <tr><td>Pazartesi – Cuma</td><td>08:00 – 18:00</td></tr>
                 <tr><td>Cumartesi</td><td>10:30 – 17:00</td></tr>
                 <tr><td>Pazar</td><td>Kapalı</td></tr>
               </table>
-            </div></li>
-          </ul>
-          <div class="contact-buttons">
-            <a class="btn btn-primary" href="https://share.google/O4GDtvAfEBTPx33Xl" target="_blank" rel="noopener"><span class="material-symbols-rounded sm">directions</span> Yol tarifi al</a>
-            <a class="btn btn-wa" href="https://wa.me/905074753255?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yaz</a>
+            </dd></div>
+          </dl>
+          <div class="contact-cta">
+            <a class="btn btn-navy" href="https://share.google/O4GDtvAfEBTPx33Xl" target="_blank" rel="noopener"><span class="material-symbols-rounded">directions</span> Yol tarifi</a>
+            <a class="btn btn-wa" href="https://wa.me/905074753255?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg> WhatsApp</a>
           </div>
-        </div>
-        <div class="map">
-          <iframe
-            title="DB Odyoloji İşitme Cihazları konumu"
-            src="https://maps.google.com/maps?q=DB%20Odyoloji%20%C4%B0%C5%9Fitme%20Cihazlar%C4%B1%2C%20G%C3%B6k%C3%A7ek%20361.%20Sk.%20No%3A4%2F2%20Sincan%20Ankara&z=16&hl=tr&output=embed"
-            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-grid">
+  <footer class="foot">
+    <div class="wrap foot-grid">
       <div>
-        <div class="brand light">
-          <img class="brand-logo" src="assets/logo-white.svg" alt="DB Odyoloji" width="52" height="50">
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="assets/logo-white.svg" alt="DB Odyoloji" width="50" height="48">
           <span class="brand-text"><strong>İşitme Cihazları</strong><small>Satış ve Uygulama Merkezi</small></span>
-        </div>
-        <p class="footer-about">Sincan'da işitme testi, işitme cihazı satışı, SGK desteği ve teknik servis ile hayatın seslerini yeniden duymanız için çalışıyoruz.</p>
+        </a>
+        <p class="foot-about">Sincan'da ücretsiz işitme testi, Philips işitme cihazları, SGK desteği ve tüm markalara teknik servis.</p>
       </div>
-      <div>
-        <h4>Kurumsal</h4>
-        <a href="#surec">Hakkımızda</a>
-        <a href="#sgk">SGK Ödemeleri</a>
-        <a href="#yorumlar">Yorumlar</a>
-        <a href="#iletisim">İletişim</a>
-      </div>
-      <div>
-        <h4>Hizmetler</h4>
-        <a href="#hizmetler">Ücretsiz İşitme Testi</a>
-        <a href="#urunler">Philips İşitme Cihazları</a>
-        <a href="#servis">Tüm Markalara Teknik Servis</a>
-        <a href="#sss">Sıkça Sorulan Sorular</a>
-      </div>
+      <nav aria-label="Alt menü">
+        <h4>Sayfa</h4>
+        <a href="#yardim">Hizmetler</a>
+        <a href="#philips">Philips cihazlar</a>
+        <a href="#servis">Teknik servis</a>
+        <a href="#sgk">SGK desteği</a>
+        <a href="#sss">Sık sorulanlar</a>
+      </nav>
       <div>
         <h4>İletişim</h4>
-        <p class="footer-line"><span class="material-symbols-rounded sm">location_on</span> Gökçek, 361. Sk. No: 4/2<br>Sincan / Ankara</p>
-        <p class="footer-line"><span class="material-symbols-rounded sm">call</span> <a href="tel:+905366605220">0536 660 52 20</a></p>
-        <p class="footer-line"><span class="material-symbols-rounded sm">chat</span> <a href="https://wa.me/905074753255" target="_blank" rel="noopener">WhatsApp: 0507 475 32 55</a></p>
+        <p>Gökçek, 361. Sk. No: 4/2<br>Sincan / Ankara</p>
+        <p><a href="tel:+905366605220">0536 660 52 20</a><br><a href="https://wa.me/905074753255" target="_blank" rel="noopener">WhatsApp: 0507 475 32 55</a></p>
       </div>
     </div>
-    <div class="container footer-bottom">© <span id="year">2026</span> DB Odyoloji İşitme Cihazları. Tüm hakları saklıdır.</div>
+    <div class="wrap foot-bottom">© <span id="year">2026</span> DB Odyoloji İşitme Cihazları</div>
   </footer>
 
-  <!-- Mobil yüzen WhatsApp -->
   <a class="wa-float" href="https://wa.me/905074753255" target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .4-.06.62.47.24.55.8 1.89.87 2.03.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
   </a>
 
-  <script src="js/main.js?v=1"></script>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.950L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.270-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .4-.06.62.47.24.55.8 1.89.87 2.03.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol>
+  </svg>
+
+  <script src="js/main.js?v=11"></script>
 </body>
 </html>
