@@ -331,3 +331,19 @@ p { margin: 0; }
 @media (max-width: 900px) { .service-all-grid { grid-template-columns: 1fr; } }
 .brand.light .brand-mark { background: #fff; color: var(--primary); }
 .brand.light .brand-text small { color: #7fa3cc; }
+
+/* Logo */
+.brand { gap: .85rem; }
+.brand-logo { height: 50px; width: auto; display: block; }
+.brand-text { border-left: 2px solid var(--line); padding-left: .85rem; }
+.brand-text strong { font-weight: 800; letter-spacing: -.01em; text-transform: uppercase; font-size: 1.05rem; color: var(--primary); }
+.brand-text small { letter-spacing: .06em; font-size: .66rem; color: var(--muted); }
+.brand.light .brand-text { border-left-color: #1d3a63; }
+.brand.light .brand-text strong { color: #fff; }
+@media (max-width: 600px) {
+  .brand-logo { height: 42px; }
+  .brand-text strong { font-size: .92rem; }
+  .brand-text small { font-size: .58rem; letter-spacing: .03em; }
+}
+.brand-text small { white-space: nowrap; }
+@media (max-width: 400px) { .brand-text small { font-size: .52rem; letter-spacing: 0; } .brand-text { padding-left: .65rem; } .brand { gap: .65rem; } }
